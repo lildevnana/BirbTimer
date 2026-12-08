@@ -1,0 +1,11 @@
+{
+  "name": "BirbTimer Development",
+  "image": "node:26-bookworm",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}
